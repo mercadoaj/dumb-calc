@@ -10,14 +10,6 @@ Tapping **=** opens a mock paywall: pay by credit card to reveal the result. It 
 
 Keyboard works too: digits, `. + - * /`, Enter or `=` to evaluate, Backspace, Esc to clear.
 
-<<<<<<< HEAD
-## Clone
-
-```bash
-git clone https://github.com/mercadoaj/dumb-calc.git
-```
-
-=======
 ## Android phone
 
 On a computer with Flutter and the Android SDK installed:
@@ -41,7 +33,6 @@ flutter run
 
 If multiple devices are listed, pick the phone with `flutter run -d <deviceId>`.
 
->>>>>>> flutter-src/main
 ## Run
 
 ```bash
