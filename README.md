@@ -10,12 +10,38 @@ Tapping **=** opens a mock paywall: pay by credit card to reveal the result. It 
 
 Keyboard works too: digits, `. + - * /`, Enter or `=` to evaluate, Backspace, Esc to clear.
 
+<<<<<<< HEAD
 ## Clone
 
 ```bash
 git clone https://github.com/mercadoaj/dumb-calc.git
 ```
 
+=======
+## Android phone
+
+On a computer with Flutter and the Android SDK installed:
+
+1. On the phone: **Settings → Developer options → USB debugging** (on).
+2. Plug in USB (or use wireless debugging), accept the trust prompt.
+3. Confirm the device shows up:
+
+```bash
+flutter devices
+```
+
+4. Then:
+
+```bash
+git clone https://github.com/mercadoaj/dumb-calc.git
+cd dumb-calc
+flutter pub get
+flutter run
+```
+
+If multiple devices are listed, pick the phone with `flutter run -d <deviceId>`.
+
+>>>>>>> flutter-src/main
 ## Run
 
 ```bash
